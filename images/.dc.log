@@ -1,0 +1,31 @@
+LTspice 24.1.4 for Windows
+Circuit: C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ANALOG TÜM DEVRELER\ödevler\ödev4\ltspice\.dc.net
+Start Time: Sat Jan  3 22:54:47 2026
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+Ignoring BSIM parameter ACM
+Ignoring BSIM parameter HDIF
+Ignoring BSIM parameter XL
+Ignoring BSIM parameter XW
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+AsciiRawFile = true
+CompressTranOnly = false
+Compress1stOrder = false
+Compress2ndOrder = false
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+Warning: Pd = 0 is less than W.
+Warning: Ps = 0 is less than W.
+.step 
+Total elapsed time: 0.138 seconds.
+
+Files loaded:
+C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ANALOG TÜM DEVRELER\ödevler\ödev4\ltspice\.dc.net
+C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ANALOG TÜM DEVRELER\ödevler\ödev4\ltspice\tsmc250nm_models.lib
+

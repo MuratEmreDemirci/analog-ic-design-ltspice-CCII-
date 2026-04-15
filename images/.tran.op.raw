@@ -1,0 +1,136 @@
+Title: C:\Users\emred\OneDrive\Masaüstü\Yeni klasör\ANALOG TÜM DEVRELER\ödevler\ödev4\ltspice\.tran.net
+Date: Sat Jan  3 22:55:52 2026
+Plotname: Operating Point
+Flags: real
+No. Variables: 63
+No. Points:            1
+Offset:    0.0000000000000000e+00
+Command: Linear Technology Corporation LTspice
+Variables:
+	0	V(11)	voltage
+	1	V(9)	voltage
+	2	V(5)	voltage
+	3	V(2)	voltage
+	4	V(1)	voltage
+	5	V(10)	voltage
+	6	V(8)	voltage
+	7	V(4)	voltage
+	8	V(7)	voltage
+	9	V(6)	voltage
+	10	V(3)	voltage
+	11	I(VDD)	device_current
+	12	I(Iref)	device_current
+	13	Id(M5)	device_current
+	14	Ig(M5)	device_current
+	15	Is(M5)	device_current
+	16	Ib(M5)	device_current
+	17	Id(M10)	device_current
+	18	Ig(M10)	device_current
+	19	Is(M10)	device_current
+	20	Ib(M10)	device_current
+	21	Id(M11)	device_current
+	22	Ig(M11)	device_current
+	23	Is(M11)	device_current
+	24	Ib(M11)	device_current
+	25	I(Vsin)	device_current
+	26	Id(M2)	device_current
+	27	Ig(M2)	device_current
+	28	Is(M2)	device_current
+	29	Ib(M2)	device_current
+	30	Id(M3)	device_current
+	31	Ig(M3)	device_current
+	32	Is(M3)	device_current
+	33	Ib(M3)	device_current
+	34	Id(M8)	device_current
+	35	Ig(M8)	device_current
+	36	Is(M8)	device_current
+	37	Ib(M8)	device_current
+	38	Id(M1)	device_current
+	39	Ig(M1)	device_current
+	40	Is(M1)	device_current
+	41	Ib(M1)	device_current
+	42	Id(M4)	device_current
+	43	Ig(M4)	device_current
+	44	Is(M4)	device_current
+	45	Ib(M4)	device_current
+	46	Id(M6)	device_current
+	47	Ig(M6)	device_current
+	48	Is(M6)	device_current
+	49	Ib(M6)	device_current
+	50	Id(M7)	device_current
+	51	Ig(M7)	device_current
+	52	Is(M7)	device_current
+	53	Ib(M7)	device_current
+	54	I(VSS)	device_current
+	55	Id(M9)	device_current
+	56	Ig(M9)	device_current
+	57	Is(M9)	device_current
+	58	Ib(M9)	device_current
+	59	Id(M12)	device_current
+	60	Ig(M12)	device_current
+	61	Is(M12)	device_current
+	62	Ib(M12)	device_current
+Values:
+0		-2.000000000000000e+00
+	-1.495587715295863e+00
+	1.309821607574363e+00
+	6.784780252971729e-04
+	0.000000000000000e+00
+	2.000000000000000e+00
+	1.314581500838413e+00
+	8.322572523148642e-01
+	-1.491588338607545e+00
+	-1.171878018721659e+00
+	-7.638008655106177e-01
+	-8.595969353659169e-05
+	2.000000000000000e-05
+	-2.053195550904459e-05
+	-0.000000000000000e+00
+	2.053195433130184e-05
+	1.177742747685136e-12
+	2.149900333960882e-05
+	0.000000000000000e+00
+	-2.149900282119716e-05
+	-5.184116613634096e-13
+	-2.392872416556034e-05
+	-0.000000000000000e+00
+	2.392872139175947e-05
+	2.773800865510618e-12
+	-4.866396704225422e-07
+	-2.149900333960859e-05
+	-0.000000000000000e+00
+	2.149899782869873e-05
+	5.510909860582248e-12
+	2.053195550904459e-05
+	0.000000000000000e+00
+	-2.053195065678734e-05
+	-4.852257252314865e-12
+	2.000000000000003e-05
+	0.000000000000000e+00
+	-1.999999948558774e-05
+	-5.144122846702334e-13
+	2.149900315919921e-05
+	0.000000000000000e+00
+	-2.149899782869912e-05
+	-5.330500085599660e-12
+	-2.101859551908793e-05
+	-0.000000000000000e+00
+	2.101859032720991e-05
+	5.191878018721660e-12
+	-1.999999999999997e-05
+	-0.000000000000000e+00
+	1.999999930458148e-05
+	6.954184991615556e-13
+	2.101859551908795e-05
+	0.000000000000000e+00
+	-2.101859468096597e-05
+	-8.381219812783407e-13
+	8.644633320701452e-05
+	-2.149900315919902e-05
+	-0.000000000000000e+00
+	2.149900245902063e-05
+	7.001783924256115e-13
+	2.392872416556047e-05
+	0.000000000000000e+00
+	-2.392872291936134e-05
+	-1.246199134489382e-12
